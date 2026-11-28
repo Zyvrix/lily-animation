@@ -62,16 +62,22 @@
     .signature {
       position: absolute;
       z-index: 2;
-      right: 0;
+      right: 1rem;
       bottom: calc(env(safe-area-inset-bottom, 0px) + 1.25rem);
-      left: 0;
       margin: 0;
-      color: #e8c1ca;
-      font-size: 0.75rem;
-      letter-spacing: 0.12em;
-      text-align: center;
+      padding: 0.35rem 0.7rem;
+      border: 1px solid rgba(242, 154, 170, 0.42);
+      border-radius: 999px;
+      background: rgba(57, 30, 40, 0.76);
+      box-shadow: 0 0 0.9rem rgba(242, 154, 170, 0.2);
+      color: #ffe3e8;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.8rem;
+      font-style: italic;
+      letter-spacing: 0.04em;
       text-shadow: 0 0.1rem 0.8rem rgba(0, 0, 0, 0.9);
       pointer-events: none;
+      backdrop-filter: blur(6px);
     }
 
     .title h1 {
@@ -141,7 +147,7 @@
 
     <div class="title">
       <h1>For You &gt;3 <span class="heart" aria-hidden="true">♥</span></h1>
-      <p class="signature">by amit</p>
+      <p class="signature">by Amit</p>
     </div>
     
 
